@@ -1,101 +1,109 @@
-# Hi 👋, I'm Ashitosh Tandle
+# Hi there 👋, I'm Ashitosh Tandle
 
-### DevOps Engineer | AWS Cloud | Kubernetes | Terraform | CI/CD | Linux
+### ☁️ DevOps Engineer | AWS Certified Solutions Architect Associate | Cloud Automation Enthusiast
 
-🚀 Passionate DevOps Engineer with 4+ years of experience in cloud infrastructure, automation, CI/CD pipelines, and container orchestration.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?lines=DevOps+Engineer;AWS+Certified+Solutions+Architect;Terraform+%7C+Docker+%7C+Kubernetes;CI%2FCD+Automation+Engineer;Always+Learning+New+Technologies&center=true&width=800&height=50">
+</p>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-* 🔭 Currently working on Cloud & DevOps projects
-* 🌱 Learning Advanced Kubernetes, GitOps, and Platform Engineering
-* ☁️ Hands-on experience with AWS Cloud Services
-* 🐳 Experienced in Docker & Kubernetes
-* ⚙️ Building CI/CD pipelines using Jenkins & GitHub Actions
-* 📚 Preparing for DevOps and Cloud Architect roles
-* 💬 Ask me about AWS, Linux, Docker, Kubernetes, Terraform, Jenkins, Git, and CI/CD
+* 💼 DevOps Engineer with 4+ years of hands-on experience in Cloud & Infrastructure Automation
+* ☁️ AWS Certified Solutions Architect – Associate
+* 🏗️ Skilled in designing scalable AWS infrastructure using Terraform
+* 🐳 Containerized and deployed applications using Docker & Kubernetes (EKS)
+* 🔄 Built CI/CD pipelines using Jenkins, GitHub Actions, and GitLab CI/CD
+* 📊 Experienced with Prometheus, Grafana, CloudWatch & CloudTrail
+* 🎯 Background of 8+ years in Production Operations & Technical Support
+* 🌍 Domain Experience: Travel & Hospitality
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Cloud
+### Cloud Platforms
 
-AWS (EC2, VPC, IAM, S3, Route53, ELB, Auto Scaling)
-
-### DevOps Tools
-
-Jenkins | GitHub Actions | Git | GitLab
-
-### Containers & Orchestration
-
-Docker | Kubernetes | Helm
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws)
 
 ### Infrastructure as Code
 
-Terraform | CloudFormation
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge\&logo=terraform)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge\&logo=ansible)
+
+### Containers & Orchestration
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge\&logo=kubernetes)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge\&logo=helm)
+
+### CI/CD
+
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge\&logo=jenkins)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge\&logo=github-actions)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge\&logo=gitlab)
 
 ### Monitoring
 
-Prometheus | Grafana | CloudWatch
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge\&logo=prometheus)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge\&logo=grafana)
+![CloudWatch](https://img.shields.io/badge/CloudWatch-FF9900?style=for-the-badge\&logo=amazonaws)
 
 ### Scripting
 
-Bash | Shell Script | YAML | JSON
-
-### Operating Systems
-
-Linux (RHEL, Ubuntu, Amazon Linux)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge\&logo=gnu-bash)
 
 ---
 
-## 🚀 Featured Projects
+## 🔥 Featured Projects
 
-### AWS EKS Deployment
+### CI/CD Pipeline on AWS EKS
 
-* Created EKS Cluster using Terraform
-* Automated application deployment using GitHub Actions
-* Configured Load Balancer and Auto Scaling
+* GitHub Actions + Jenkins based deployment pipeline
+* Docker image build and push automation
+* Kubernetes deployment using Helm charts
+* Blue-Green and Rolling Update strategies
 
-### CI/CD Pipeline
+### AWS Infrastructure Automation
 
-* Jenkins Pipeline for Build, Test and Deploy
-* Docker Image Build & Push to Registry
-* Kubernetes Deployment Automation
+* Terraform modules for VPC, EC2, ALB, IAM, Auto Scaling
+* Remote State Management using S3 & DynamoDB
+* Automated provisioning reducing deployment effort significantly
 
-### Infrastructure Automation
+### Monitoring & Observability
 
-* Automated AWS Infrastructure using Terraform
-* Modular Terraform Architecture
-* State Management using S3 Backend
-
----
-
-## 📜 Certifications
-
-* AWS Certified Cloud Practitioner
-* AWS Solutions Architect Associate (Preparing)
-* Kubernetes (Preparing)
+* Prometheus + Grafana dashboards
+* CloudWatch alerts and monitoring
+* SLA-focused production support
 
 ---
 
-## 📈 GitHub Stats
+## 🏆 Certifications
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true)
+🏅 AWS Certified Solutions Architect – Associate
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact)
+🏅 AWS Cloud Practitioner
 
 ---
 
-## 🤝 Connect With Me
+## 📈 GitHub Statistics
 
-* LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
-* GitHub: https://github.com/YOUR_USERNAME
-* Email: [yourmail@gmail.com](mailto:yourmail@gmail.com)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ashutandle\&show_icons=true\&count_private=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ashutandle)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ashutandle\&layout=compact)
 
 ---
 
-⭐ Always learning, automating, and building scalable cloud solutions.
+## 📫 Connect With Me
+
+* LinkedIn: https://linkedin.com/in/ashitosh-tandle-devops
+* Email: [ashutandle@gmail.com](mailto:ashutandle@gmail.com)
+
+---
+
+### ⚡ Fun Fact
+
+"Automating repetitive work today saves hundreds of hours tomorrow."
